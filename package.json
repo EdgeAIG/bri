@@ -1,0 +1,28 @@
+{
+  "name": "alvar-learning-first",
+  "version": "1.0.0",
+  "description": "ALVAR — Learning First UI. One teacher, one mind: probe, plan, teach, lock in. The Alvar method, as a learning interface at the level of Khan Academy, MIT OCW, and edX.",
+  "main": "server.js",
+  "bin": {
+    "alvar": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --dev"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "education",
+    "alvar-method",
+    "khan-academy",
+    "self-paced",
+    "agent-skills",
+    "pi",
+    "opencode",
+    "tutor"
+  ]
+}

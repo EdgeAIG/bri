@@ -1,0 +1,5 @@
+# local learning artifacts (the method writes to ~/.alvar, not here)
+.alvar/
+# critic evidence snapshots (reports are kept in .critic/*.md)
+.critic/*.png
+.critic/*.json

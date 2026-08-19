@@ -1,0 +1,89 @@
+/* ─────────────────────────────────────────────────────────────
+   ALVAR · Learning First — design tokens
+   "Quiet brilliance": ink, paper, ember. Serif for the voice,
+   sans for the machine. One accent per subject.
+   ───────────────────────────────────────────────────────────── */
+:root{
+  /* type */
+  --font-serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --font-sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+
+  /* dark (default) */
+  --ink:#0b0e13;
+  --ink-2:#0f131a;
+  --surface:#141923;
+  --surface-2:#1a2130;
+  --surface-3:#212a3c;
+  --line:rgba(255,255,255,.08);
+  --line-strong:rgba(255,255,255,.16);
+  --text:#eae7df;
+  --text-2:#b8bdc9;
+  --text-3:#8b93a3;
+  --text-4:#6e7788;
+  --ember:#e8b84b;
+  --ember-strong:#e8b84b;
+  --ember-ink:#201703;
+  --ember-soft:rgba(232,184,75,.14);
+  --ember-line:rgba(232,184,75,.38);
+  --ok:#4cc38a; --ok-soft:rgba(76,195,138,.13);
+  --warn:#e8a13c; --warn-soft:rgba(232,161,60,.13);
+  --bad:#e46a6a; --bad-soft:rgba(228,106,106,.13);
+  --info:#6ea8e8; --info-soft:rgba(110,168,232,.13);
+
+  /* subject accents */
+  --acc:#8b7cf6;          /* default: mathematics violet */
+  --acc-soft:rgba(139,124,246,.13);
+  --acc-line:rgba(139,124,246,.38);
+
+  /* geometry */
+  --r-sm:8px; --r-md:14px; --r-lg:22px; --r-xl:30px;
+  --shadow-1:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  --shadow-2:0 8px 30px rgba(0,0,0,.45);
+  --nav-h:60px;
+
+  /* motion */
+  --ease: cubic-bezier(.22,.8,.3,1);
+  --fast:.18s; --mid:.32s; --slow:.6s;
+
+  /* layout */
+  --maxw:1180px;
+  --maxw-narrow:760px;
+}
+
+[data-theme="light"]{
+  --ink:#f7f4ee;
+  --ink-2:#f2eee6;
+  --surface:#ffffff;
+  --surface-2:#f6f3ec;
+  --surface-3:#ede8dd;
+  --line:rgba(20,26,38,.1);
+  --line-strong:rgba(20,26,38,.22);
+  --text:#1d222c;
+  --text-2:#414857;
+  --text-3:#5f6879;
+  --text-4:#7d8696;
+  --ember:#94690f;
+  --ember-strong:#ad7d18;
+  --ember-ink:#241a06;
+  --ember-soft:rgba(148,105,15,.12);
+  --ember-line:rgba(148,105,15,.4);
+  --ok:#1f8a5b; --ok-soft:rgba(31,138,91,.12);
+  --warn:#b26a12; --warn-soft:rgba(178,106,18,.12);
+  --bad:#c94f4f; --bad-soft:rgba(201,79,79,.12);
+  --info:#2f6fbe; --info-soft:rgba(47,111,190,.12);
+  --acc:#5b4bd4; --acc-soft:rgba(91,75,212,.1); --acc-line:rgba(91,75,212,.32);
+  --shadow-1:0 1px 2px rgba(20,26,38,.08),0 6px 20px rgba(20,26,38,.07);
+  --shadow-2:0 10px 36px rgba(20,26,38,.16);
+}
+
+/* subject accent map */
+[data-subject="mathematics"]{--acc:#8b7cf6;--acc-soft:rgba(139,124,246,.13);--acc-line:rgba(139,124,246,.4)}
+[data-subject="algebra"]{--acc:#4cc3b8;--acc-soft:rgba(76,195,184,.13);--acc-line:rgba(76,195,184,.4)}
+[data-subject="calculus"]{--acc:#e8a13c;--acc-soft:rgba(232,161,60,.13);--acc-line:rgba(232,161,60,.4)}
+[data-subject="computing"]{--acc:#6ea8e8;--acc-soft:rgba(110,168,232,.13);--acc-line:rgba(110,168,232,.4)}
+[data-subject="physics"]{--acc:#58c8e8;--acc-soft:rgba(88,200,232,.13);--acc-line:rgba(88,200,232,.4)}
+[data-subject="body"]{--acc:#3ec9a7;--acc-soft:rgba(62,201,167,.13);--acc-line:rgba(62,201,167,.4)}
+[data-subject="music"]{--acc:#e8768b;--acc-soft:rgba(232,118,139,.13);--acc-line:rgba(232,118,139,.4)}
+[data-subject="humanities"]{--acc:#d8a15c;--acc-soft:rgba(216,161,92,.13);--acc-line:rgba(216,161,92,.4)}
+[data-subject="economics"]{--acc:#9d8ae0;--acc-soft:rgba(157,138,224,.13);--acc-line:rgba(157,138,224,.4)}
