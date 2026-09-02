@@ -54,7 +54,7 @@ export function Quiz(container, {questions, mode="lockin", onDone, onTalk, shuff
     html += `</div>`;
     if(p.phase==="ask"){
       html += `<div class="quiz-actions">
-        <button class="btn sm ghost" id="q-talk">💬 Talk through your reasoning</button>
+        ${onTalk?`<button class="btn sm ghost" id="q-talk">💬 Talk through your reasoning</button>`:""}
         <span style="flex:1"></span>
         <button class="btn sm" id="q-submit" disabled>Lock in</button>
       </div>`;

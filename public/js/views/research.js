@@ -242,7 +242,7 @@ export function researchView(){
           <div class="card dash-card">
             <div class="dc-label">${esc(t)}</div>
             <p style="font-size:14.5px;color:var(--text-2);line-height:1.65">${esc(d)}</p>
-            <div style="margin-top:12px"><a class="btn sm ghost" href="#/learn?subject=${t.toLowerCase()}">See paths →</a></div>
+            <div style="margin-top:12px"><a class="btn sm ghost" href="#/learn?subject=${t==="The body"?"body":t.toLowerCase()}">See paths →</a></div>
           </div>`).join("")}
       </div>`;
   }

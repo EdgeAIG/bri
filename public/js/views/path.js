@@ -49,7 +49,7 @@ export function pathView(id){
         <h2 style="margin:10px 0 6px">Path mastered</h2>
         <p style="color:var(--text-2);max-width:520px;margin:0 auto 20px">Every node is locked in. Keep the edge sharp — reviews are scheduled and waiting for you.</p>
         <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-          <a class="btn" href="#/review">Spaced review</a>
+          <a class="btn" href="#/profile">Spaced review</a>
           <a class="btn primary" href="#/learn">Another path</a>
         </div>
       </div>`;

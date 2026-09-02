@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "ports": {"preview": 4173, "additional": {}},
+  "resources": {"preview": {"cpu": 1, "memoryGiB": 1}},
+  "scripts": {
+    "setup": {"enabled": true, "command": null},
+    "run": {"enabled": true, "command": "node server.js --dev"},
+    "archive": {"enabled": true, "command": null},
+    "check": {"enabled": true, "command": null}
+  },
+  "mcpServers": []
+}

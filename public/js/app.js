@@ -11,10 +11,10 @@ import { profileView } from "./views/profile.js";
 
 const ROUTES = [
   {re:/^#\/home$/, v:homeView},
-  {re:/^#\/learn$/, v:catalogView},
+  {re:/^#\/learn(?:\?.*)?$/, v:catalogView},
   {re:/^#\/path\/([a-z0-9-]+)$/, v:(m)=>pathView(m[0])},
   {re:/^#\/learn\/([a-z0-9-]+)\/([a-z0-9-]+)$/, v:(m)=>playerView(m[0], m[1])},
-  {re:/^#\/research$/, v:researchView},
+  {re:/^#\/research(?:\?.*)?$/, v:researchView},
   {re:/^#\/setup$/, v:setupView},
   {re:/^#\/profile$/, v:profileView},
 ];
